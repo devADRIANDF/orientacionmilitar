@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-14",
+ "generado": "2026-12-17",
  "propiedad": "sc-domain:orientacionmilitar.com",
- "desde": "2026-09-14",
- "hasta": "2026-12-12",
+ "desde": "2026-09-17",
+ "hasta": "2026-12-15",
  "totales": {
-  "clics": 103,
-  "impresiones": 11812
+  "clics": 110,
+  "impresiones": 13012
  },
  "consultas": [
   {
    "query": "ezapac",
    "clics": 3,
-   "impresiones": 644,
-   "ctr": 0.5,
-   "posicion": 7.9
+   "impresiones": 721,
+   "ctr": 0.4,
+   "posicion": 7.8
   },
   {
    "query": "oposiciones ejercito",
    "clics": 3,
-   "impresiones": 71,
-   "ctr": 4.2,
-   "posicion": 55.4
+   "impresiones": 73,
+   "ctr": 4.1,
+   "posicion": 54.1
   },
   {
    "query": "orientacion militar",
@@ -32,9 +32,9 @@
   {
    "query": "imc ejercito",
    "clics": 2,
-   "impresiones": 6,
-   "ctr": 33.3,
-   "posicion": 4.5
+   "impresiones": 7,
+   "ctr": 28.6,
+   "posicion": 5
   },
   {
    "query": "oposiciones militar",
@@ -67,23 +67,23 @@
   {
    "query": "plazas ejercito 2027",
    "clics": 1,
-   "impresiones": 8,
-   "ctr": 12.5,
-   "posicion": 6.4
+   "impresiones": 13,
+   "ctr": 7.7,
+   "posicion": 7.6
   },
   {
    "query": "reservista voluntario 2026",
    "clics": 1,
-   "impresiones": 16,
-   "ctr": 6.2,
-   "posicion": 6.4
+   "impresiones": 17,
+   "ctr": 5.9,
+   "posicion": 6.5
   },
   {
    "query": "vacantes ume 2026",
    "clics": 1,
-   "impresiones": 6,
-   "ctr": 16.7,
-   "posicion": 7
+   "impresiones": 8,
+   "ctr": 12.5,
+   "posicion": 7.2
   },
   {
    "query": "1 ciclo tropa y marineria 2017",
@@ -128,6 +128,13 @@
    "posicion": 11
   },
   {
+   "query": "acceso a ejercito",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 31
+  },
+  {
    "query": "acceso a oficiales",
    "clics": 0,
    "impresiones": 2,
@@ -158,9 +165,9 @@
   {
    "query": "acceso ejercito",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 48
+   "posicion": 44.5
   },
   {
    "query": "acceso oficiales ejercito",
@@ -198,6 +205,13 @@
    "posicion": 11
   },
   {
+   "query": "alistamiento ejercito",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 27
+  },
+  {
    "query": "alistamiento ejercito español",
    "clics": 0,
    "impresiones": 1,
@@ -214,9 +228,9 @@
   {
    "query": "alistamiento militar",
    "clics": 0,
-   "impresiones": 5,
+   "impresiones": 6,
    "ctr": 0,
-   "posicion": 48
+   "posicion": 46.2
   },
   {
    "query": "alistarme al ejercito",
@@ -224,6 +238,13 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 36
+  },
+  {
+   "query": "alistarme en el ejercito",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 37
   },
   {
    "query": "alistarse a la legion",
@@ -235,9 +256,9 @@
   {
    "query": "alistarse al ejercito",
    "clics": 0,
-   "impresiones": 4,
+   "impresiones": 5,
    "ctr": 0,
-   "posicion": 42.8
+   "posicion": 38.2
   },
   {
    "query": "alistarse al ejercito español",
@@ -249,9 +270,9 @@
   {
    "query": "alistarse ejercito",
    "clics": 0,
-   "impresiones": 13,
+   "impresiones": 14,
    "ctr": 0,
-   "posicion": 56.2
+   "posicion": 54.3
   },
   {
    "query": "alistarse ejercito español",
@@ -263,23 +284,23 @@
   {
    "query": "alistarse en el ejercito",
    "clics": 0,
-   "impresiones": 12,
+   "impresiones": 13,
    "ctr": 0,
-   "posicion": 41.1
+   "posicion": 39.8
   },
   {
    "query": "alistarse en el ejercito español",
    "clics": 0,
-   "impresiones": 6,
+   "impresiones": 8,
    "ctr": 0,
-   "posicion": 46.8
+   "posicion": 47
   },
   {
    "query": "alistarse en la legion",
    "clics": 0,
-   "impresiones": 13,
+   "impresiones": 16,
    "ctr": 0,
-   "posicion": 51.8
+   "posicion": 46.8
   },
   {
    "query": "alistarse fuerzas armadas",
@@ -296,11 +317,18 @@
    "posicion": 38.7
   },
   {
+   "query": "apendice 8 tropa y marineria",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 45
+  },
+  {
    "query": "apuntarse al ejercito",
    "clics": 0,
-   "impresiones": 8,
+   "impresiones": 9,
    "ctr": 0,
-   "posicion": 58.5
+   "posicion": 55.7
   },
   {
    "query": "apuntarse al ejercito español",
@@ -315,6 +343,13 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 3
+  },
+  {
+   "query": "argentina no?",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 5
   },
   {
    "query": "ascender a oficial ejército",
@@ -354,9 +389,9 @@
   {
    "query": "baremo tropa y marinería",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 4,
    "ctr": 0,
-   "posicion": 76.5
+   "posicion": 73.5
   },
   {
    "query": "base el principe",
@@ -382,9 +417,9 @@
   {
    "query": "base principe",
    "clics": 0,
-   "impresiones": 62,
+   "impresiones": 67,
    "ctr": 0,
-   "posicion": 14.2
+   "posicion": 14.4
   },
   {
    "query": "base principe bripac",
@@ -438,9 +473,9 @@
   {
    "query": "brigada almogávares vi de paracaidistas",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 4,
    "ctr": 0,
-   "posicion": 40
+   "posicion": 20.8
   },
   {
    "query": "brigada de paracaidistas",
@@ -452,9 +487,9 @@
   {
    "query": "brigada paracaidista",
    "clics": 0,
-   "impresiones": 13,
+   "impresiones": 14,
    "ctr": 0,
-   "posicion": 28.2
+   "posicion": 29.2
   },
   {
    "query": "brigada paracaidista alcantarilla",
@@ -480,23 +515,23 @@
   {
    "query": "brigada paracaidista madrid",
    "clics": 0,
-   "impresiones": 4,
+   "impresiones": 5,
    "ctr": 0,
-   "posicion": 26.8
+   "posicion": 27.4
   },
   {
    "query": "brigada paracaidista murcia",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 43
+   "posicion": 42.7
   },
   {
    "query": "brigada paracaidista paracuellos",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 32
+   "posicion": 29.3
   },
   {
    "query": "brigada paracaidista paracuellos del jarama",
@@ -508,9 +543,9 @@
   {
    "query": "brigada paracaidistas",
    "clics": 0,
-   "impresiones": 6,
+   "impresiones": 10,
    "ctr": 0,
-   "posicion": 39.5
+   "posicion": 38.5
   },
   {
    "query": "brigadas paracaidistas",
@@ -536,9 +571,9 @@
   {
    "query": "bripac",
    "clics": 0,
-   "impresiones": 76,
+   "impresiones": 77,
    "ctr": 0,
-   "posicion": 10.5
+   "posicion": 10.6
   },
   {
    "query": "bripac alcantarilla",
@@ -550,14 +585,14 @@
   {
    "query": "bripac como llegar",
    "clics": 0,
-   "impresiones": 3,
+   "impresiones": 4,
    "ctr": 0,
-   "posicion": 10.3
+   "posicion": 9.8
   },
   {
    "query": "bripac donde esta",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
    "posicion": 11
   },
@@ -571,30 +606,30 @@
   {
    "query": "bripac madrid",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 29
+   "posicion": 28.3
   },
   {
    "query": "bripac murcia",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 4,
    "ctr": 0,
-   "posicion": 36
+   "posicion": 45
   },
   {
    "query": "bripac paracuellos",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 39.5
+   "posicion": 43.7
   },
   {
    "query": "bripac que es",
    "clics": 0,
-   "impresiones": 10,
+   "impresiones": 11,
    "ctr": 0,
-   "posicion": 10.6
+   "posicion": 12.3
   },
   {
    "query": "bripac valencia",
@@ -667,11 +702,18 @@
    "posicion": 70
   },
   {
+   "query": "carrera militar en españa",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 57
+  },
+  {
    "query": "carrera militar españa",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 44.5
+   "posicion": 46
   },
   {
    "query": "carreras ejercito",
@@ -718,9 +760,9 @@
   {
    "query": "cita previa ejercito",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 16
+   "posicion": 14.7
   },
   {
    "query": "cita previa fuerzas armadas",
@@ -739,9 +781,9 @@
   {
    "query": "cita previa reclutamiento",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 23
+   "posicion": 20.5
   },
   {
    "query": "cita previa reservista voluntario 2026",
@@ -753,16 +795,23 @@
   {
    "query": "cita previa tropa y marineria",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 4,
    "ctr": 0,
-   "posicion": 26
+   "posicion": 25.5
+  },
+  {
+   "query": "cita previa tropa y marineria 2026",
+   "clics": 0,
+   "impresiones": 4,
+   "ctr": 0,
+   "posicion": 31.8
   },
   {
    "query": "cita previa tropa y marinería",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 4,
    "ctr": 0,
-   "posicion": 33
+   "posicion": 29.8
   },
   {
    "query": "cita previa tropa y marinería 2026",
@@ -781,9 +830,16 @@
   {
    "query": "cita tropa y marineria",
    "clics": 0,
+   "impresiones": 3,
+   "ctr": 0,
+   "posicion": 50.7
+  },
+  {
+   "query": "cita tropa y marineria 2026",
+   "clics": 0,
    "impresiones": 2,
    "ctr": 0,
-   "posicion": 62
+   "posicion": 45
   },
   {
    "query": "citas militares",
@@ -821,6 +877,13 @@
    "posicion": 21
   },
   {
+   "query": "como accedo",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 9
+  },
+  {
    "query": "como alistarse al ejercito español",
    "clics": 0,
    "impresiones": 9,
@@ -851,9 +914,9 @@
   {
    "query": "como entrar al ejercito",
    "clics": 0,
-   "impresiones": 3,
+   "impresiones": 4,
    "ctr": 0,
-   "posicion": 56.3
+   "posicion": 59.8
   },
   {
    "query": "como entrar al ejército",
@@ -872,9 +935,9 @@
   {
    "query": "como entrar en el ejercito",
    "clics": 0,
-   "impresiones": 3,
+   "impresiones": 11,
    "ctr": 0,
-   "posicion": 50.3
+   "posicion": 46.3
   },
   {
    "query": "como entrar en la legion española",
@@ -886,9 +949,9 @@
   {
    "query": "como entrar en la ume",
    "clics": 0,
-   "impresiones": 16,
+   "impresiones": 17,
    "ctr": 0,
-   "posicion": 38.9
+   "posicion": 38.8
   },
   {
    "query": "como es ser militar",
@@ -900,9 +963,9 @@
   {
    "query": "como ingresar al ejercito",
    "clics": 0,
-   "impresiones": 10,
+   "impresiones": 11,
    "ctr": 0,
-   "posicion": 66.1
+   "posicion": 63.8
   },
   {
    "query": "como ingresar al ejercito español",
@@ -963,9 +1026,9 @@
   {
    "query": "como ser militar en españa",
    "clics": 0,
-   "impresiones": 5,
+   "impresiones": 7,
    "ctr": 0,
-   "posicion": 50.6
+   "posicion": 50.1
   },
   {
    "query": "como ser reservista voluntario",
@@ -998,9 +1061,9 @@
   {
    "query": "convocatoria ejercito 2027",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 3
+   "posicion": 30
   },
   {
    "query": "convocatoria escuelas militares 2027",
@@ -1096,9 +1159,9 @@
   {
    "query": "convocatoria tropa y marineria 2027",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 42.5
+   "posicion": 42.3
   },
   {
    "query": "convocatoria tropa y marinería 2025",
@@ -1110,9 +1173,9 @@
   {
    "query": "convocatoria tropa y marinería 2027",
    "clics": 0,
-   "impresiones": 3,
+   "impresiones": 4,
    "ctr": 0,
-   "posicion": 4.3
+   "posicion": 4.2
   },
   {
    "query": "convocatorias ejercito",
@@ -1271,9 +1334,9 @@
   {
    "query": "cuando son las convocatorias para el ejercito 2027",
    "clics": 0,
-   "impresiones": 9,
+   "impresiones": 11,
    "ctr": 0,
-   "posicion": 6.4
+   "posicion": 7.3
   },
   {
    "query": "cuando son las inscripciones para el ejercito 2027",
@@ -1346,11 +1409,18 @@
    "posicion": 45
   },
   {
+   "query": "de donde son los legionarios",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 32
+  },
+  {
    "query": "de quien depende la ume",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 40
+   "posicion": 48
   },
   {
    "query": "destinos ejercito",
@@ -1365,6 +1435,13 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 6
+  },
+  {
+   "query": "dimelos",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 4
   },
   {
    "query": "donde esta el cuartel de la legion",
@@ -1383,16 +1460,16 @@
   {
    "query": "donde esta la legion",
    "clics": 0,
-   "impresiones": 28,
+   "impresiones": 29,
    "ctr": 0,
-   "posicion": 6.0
+   "posicion": 5.9
   },
   {
    "query": "donde esta la legion en españa",
    "clics": 0,
-   "impresiones": 40,
+   "impresiones": 49,
    "ctr": 0,
-   "posicion": 9.5
+   "posicion": 8.7
   },
   {
    "query": "donde estan los cuarteles de la legion española",
@@ -1425,9 +1502,9 @@
   {
    "query": "donde está la legión española",
    "clics": 0,
-   "impresiones": 8,
+   "impresiones": 11,
    "ctr": 0,
-   "posicion": 8.2
+   "posicion": 12.8
   },
   {
    "query": "donde hay legion en españa",
@@ -1460,9 +1537,9 @@
   {
    "query": "día de las fuerzas armadas 2027",
    "clics": 0,
-   "impresiones": 3,
+   "impresiones": 4,
    "ctr": 0,
-   "posicion": 17.3
+   "posicion": 23.8
   },
   {
    "query": "ecuador",
@@ -1486,11 +1563,25 @@
    "posicion": 61.5
   },
   {
+   "query": "edad maxima reservista voluntario",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 10
+  },
+  {
    "query": "edad militar",
    "clics": 0,
    "impresiones": 5,
    "ctr": 0,
    "posicion": 34
+  },
+  {
+   "query": "edad máxima para entrar en el ejercito",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 27
   },
   {
    "query": "edad máxima para entrar en el ejército español",
@@ -1544,9 +1635,9 @@
   {
    "query": "ejercito entrar",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 73.5
+   "posicion": 57.3
   },
   {
    "query": "ejercito español alistarse",
@@ -1558,9 +1649,9 @@
   {
    "query": "ejercito español requisitos",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 53
+   "posicion": 62.7
   },
   {
    "query": "ejercito paracaidista",
@@ -1600,9 +1691,9 @@
   {
    "query": "ejército español requisitos",
    "clics": 0,
-   "impresiones": 4,
+   "impresiones": 5,
    "ctr": 0,
-   "posicion": 72.8
+   "posicion": 63.4
   },
   {
    "query": "ejércitos extranjeros",
@@ -1705,9 +1796,9 @@
   {
    "query": "entrar al ejercito",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 47
+   "posicion": 37.5
   },
   {
    "query": "entrar al ejército",
@@ -1715,6 +1806,13 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 4
+  },
+  {
+   "query": "entrar al servicio militar",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 6
   },
   {
    "query": "entrar como oficial en el ejército español",
@@ -1733,9 +1831,16 @@
   {
    "query": "entrar en el ejercito",
    "clics": 0,
+   "impresiones": 2,
+   "ctr": 0,
+   "posicion": 33.5
+  },
+  {
+   "query": "entrar en el ejercito español",
+   "clics": 0,
    "impresiones": 1,
    "ctr": 0,
-   "posicion": 32
+   "posicion": 46
   },
   {
    "query": "entrar en el ejercito español requisitos",
@@ -1754,16 +1859,16 @@
   {
    "query": "escuadron de zapadores paracaidistas",
    "clics": 0,
-   "impresiones": 6,
+   "impresiones": 7,
    "ctr": 0,
-   "posicion": 21.5
+   "posicion": 19.9
   },
   {
    "query": "escuadrón de zapadores paracaidistas",
    "clics": 0,
-   "impresiones": 26,
+   "impresiones": 27,
    "ctr": 0,
-   "posicion": 11.5
+   "posicion": 11.4
   },
   {
    "query": "escuadrón de zapadores paracaidistas (ezapac)",
@@ -1824,23 +1929,23 @@
   {
    "query": "ezapac ejercito del aire",
    "clics": 0,
-   "impresiones": 79,
+   "impresiones": 86,
    "ctr": 0,
-   "posicion": 9.7
+   "posicion": 9.5
   },
   {
    "query": "ezapac españa",
    "clics": 0,
-   "impresiones": 20,
+   "impresiones": 24,
    "ctr": 0,
-   "posicion": 7.6
+   "posicion": 7.7
   },
   {
    "query": "ezapac que es",
    "clics": 0,
-   "impresiones": 10,
+   "impresiones": 13,
    "ctr": 0,
-   "posicion": 9
+   "posicion": 9.2
   },
   {
    "query": "ezepac",
@@ -1852,9 +1957,9 @@
   {
    "query": "ezpac",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 51
+   "posicion": 35.7
   },
   {
    "query": "familiar",
@@ -1869,6 +1974,20 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 6
+  },
+  {
+   "query": "feindef 2027",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 4
+  },
+  {
+   "query": "ffaa españa",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 5
   },
   {
    "query": "ficha de cobro ejercito 2026",
@@ -1943,9 +2062,9 @@
   {
    "query": "ideario paracaidista",
    "clics": 0,
-   "impresiones": 9,
+   "impresiones": 11,
    "ctr": 0,
-   "posicion": 41
+   "posicion": 40.2
   },
   {
    "query": "if i have dual citizenship",
@@ -1957,16 +2076,16 @@
   {
    "query": "imc militar",
    "clics": 0,
-   "impresiones": 3,
+   "impresiones": 5,
    "ctr": 0,
-   "posicion": 4.7
+   "posicion": 6.8
   },
   {
    "query": "imc para entrar al ejercito",
    "clics": 0,
-   "impresiones": 11,
+   "impresiones": 14,
    "ctr": 0,
-   "posicion": 9.4
+   "posicion": 9.6
   },
   {
    "query": "imc soldiers",
@@ -1999,16 +2118,16 @@
   {
    "query": "infanteria paracaidista",
    "clics": 0,
-   "impresiones": 5,
+   "impresiones": 6,
    "ctr": 0,
-   "posicion": 10.6
+   "posicion": 10.3
   },
   {
    "query": "ingresar al ejercito",
    "clics": 0,
-   "impresiones": 10,
+   "impresiones": 11,
    "ctr": 0,
-   "posicion": 46.9
+   "posicion": 45
   },
   {
    "query": "ingresar en el ejercito",
@@ -2034,9 +2153,9 @@
   {
    "query": "ingreso al ejercito",
    "clics": 0,
-   "impresiones": 10,
+   "impresiones": 14,
    "ctr": 0,
-   "posicion": 51.1
+   "posicion": 45
   },
   {
    "query": "ingreso al ejército",
@@ -2062,9 +2181,9 @@
   {
    "query": "ingreso en el ejercito",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 6,
    "ctr": 0,
-   "posicion": 59
+   "posicion": 44.3
   },
   {
    "query": "ingreso en el ejercito español",
@@ -2076,16 +2195,16 @@
   {
    "query": "ingreso en las fuerzas armadas",
    "clics": 0,
-   "impresiones": 12,
+   "impresiones": 16,
    "ctr": 0,
-   "posicion": 62.5
+   "posicion": 56.6
   },
   {
    "query": "ingreso fuerzas armadas",
    "clics": 0,
-   "impresiones": 13,
+   "impresiones": 15,
    "ctr": 0,
-   "posicion": 52.3
+   "posicion": 50.3
   },
   {
    "query": "inscribirse al servicio militar",
@@ -2097,16 +2216,16 @@
   {
    "query": "inscripcion militar",
    "clics": 0,
-   "impresiones": 11,
+   "impresiones": 12,
    "ctr": 0,
-   "posicion": 40.7
+   "posicion": 37.4
   },
   {
    "query": "inscripciones militar 2027",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 10
+   "posicion": 9
   },
   {
    "query": "inscripciones para el ejercito",
@@ -2139,9 +2258,9 @@
   {
    "query": "la legion",
    "clics": 0,
-   "impresiones": 22,
+   "impresiones": 23,
    "ctr": 0,
-   "posicion": 28.4
+   "posicion": 28.1
   },
   {
    "query": "la legion donde esta",
@@ -2160,9 +2279,16 @@
   {
    "query": "la legión",
    "clics": 0,
-   "impresiones": 13,
+   "impresiones": 15,
    "ctr": 0,
-   "posicion": 24.5
+   "posicion": 23.2
+  },
+  {
+   "query": "la ume",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 47
   },
   {
    "query": "la ume en madrid",
@@ -2209,9 +2335,9 @@
   {
    "query": "legion",
    "clics": 0,
-   "impresiones": 27,
+   "impresiones": 38,
    "ctr": 0,
-   "posicion": 27.4
+   "posicion": 24.8
   },
   {
    "query": "legion almeria",
@@ -2230,9 +2356,9 @@
   {
    "query": "legion española requisitos",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 61
+   "posicion": 42.3
   },
   {
    "query": "legion militar",
@@ -2256,6 +2382,20 @@
    "posicion": 59.5
   },
   {
+   "query": "legionario paracaidista",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 42
+  },
+  {
+   "query": "legionarios paracaidistas",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 38
+  },
+  {
    "query": "legiones",
    "clics": 0,
    "impresiones": 1,
@@ -2265,16 +2405,16 @@
   {
    "query": "legión",
    "clics": 0,
-   "impresiones": 31,
+   "impresiones": 52,
    "ctr": 0,
-   "posicion": 26.7
+   "posicion": 20.8
   },
   {
    "query": "legión española requisitos",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 48
+   "posicion": 37
   },
   {
    "query": "ley de tropa y marineria",
@@ -2326,6 +2466,13 @@
    "posicion": 4
   },
   {
+   "query": "mexicano",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 2
+  },
+  {
    "query": "mido 1,50",
    "clics": 0,
    "impresiones": 1,
@@ -2340,6 +2487,13 @@
    "posicion": 50
   },
   {
+   "query": "mili voluntaria en españa",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 63
+  },
+  {
    "query": "militar",
    "clics": 0,
    "impresiones": 1,
@@ -2352,6 +2506,13 @@
    "impresiones": 2,
    "ctr": 0,
    "posicion": 38.5
+  },
+  {
+   "query": "militar ume",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 63
   },
   {
    "query": "militar voluntario",
@@ -2380,6 +2541,13 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 44
+  },
+  {
+   "query": "militares ume",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 66
   },
   {
    "query": "ministerio de defensa cita previa",
@@ -2447,16 +2615,16 @@
   {
    "query": "oposiciones al ejercito",
    "clics": 0,
-   "impresiones": 9,
+   "impresiones": 11,
    "ctr": 0,
-   "posicion": 57.7
+   "posicion": 55.5
   },
   {
    "query": "oposiciones al ejército",
    "clics": 0,
-   "impresiones": 29,
+   "impresiones": 31,
    "ctr": 0,
-   "posicion": 63.4
+   "posicion": 62.5
   },
   {
    "query": "oposiciones ejercito 2027",
@@ -2489,9 +2657,9 @@
   {
    "query": "oposiciones para el ejercito",
    "clics": 0,
-   "impresiones": 8,
+   "impresiones": 10,
    "ctr": 0,
-   "posicion": 59.5
+   "posicion": 55.4
   },
   {
    "query": "oposiciones tropa y marineria 2027",
@@ -2510,9 +2678,9 @@
   {
    "query": "packs cefot",
    "clics": 0,
-   "impresiones": 24,
+   "impresiones": 27,
    "ctr": 0,
-   "posicion": 34.4
+   "posicion": 34.2
   },
   {
    "query": "para el ejercito",
@@ -2559,23 +2727,23 @@
   {
    "query": "paracaidista españa",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 30
+   "posicion": 36.5
   },
   {
    "query": "paracaidista militar",
    "clics": 0,
-   "impresiones": 5,
+   "impresiones": 6,
    "ctr": 0,
-   "posicion": 50
+   "posicion": 49.8
   },
   {
    "query": "paracaidistas",
    "clics": 0,
-   "impresiones": 10,
+   "impresiones": 13,
    "ctr": 0,
-   "posicion": 50.9
+   "posicion": 51.4
   },
   {
    "query": "paracaidistas del ejercito",
@@ -2613,6 +2781,13 @@
    "posicion": 40
   },
   {
+   "query": "paracaidistas españa",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 39
+  },
+  {
    "query": "paracaidistas españoles",
    "clics": 0,
    "impresiones": 8,
@@ -2625,6 +2800,13 @@
    "impresiones": 4,
    "ctr": 0,
    "posicion": 51.2
+  },
+  {
+   "query": "pasar a la fuerza",
+   "clics": 0,
+   "impresiones": 2,
+   "ctr": 0,
+   "posicion": 46
   },
   {
    "query": "pedir cita ejercito",
@@ -2692,9 +2874,9 @@
   {
    "query": "plazas ejercito",
    "clics": 0,
-   "impresiones": 6,
+   "impresiones": 8,
    "ctr": 0,
-   "posicion": 54.7
+   "posicion": 50.6
   },
   {
    "query": "plazas en el ejercito",
@@ -2706,9 +2888,9 @@
   {
    "query": "plazas guardia civil",
    "clics": 0,
-   "impresiones": 6,
+   "impresiones": 7,
    "ctr": 0,
-   "posicion": 55.5
+   "posicion": 57.1
   },
   {
    "query": "plazas militares",
@@ -2720,9 +2902,9 @@
   {
    "query": "plazas para el ejercito",
    "clics": 0,
-   "impresiones": 6,
+   "impresiones": 8,
    "ctr": 0,
-   "posicion": 60.7
+   "posicion": 53.8
   },
   {
    "query": "plazas reservadas militares policia nacional",
@@ -2746,11 +2928,18 @@
    "posicion": 40
   },
   {
+   "query": "plazas tropa y marineria 2027",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 20
+  },
+  {
    "query": "plazas tropa y marinería",
    "clics": 0,
-   "impresiones": 8,
+   "impresiones": 11,
    "ctr": 0,
-   "posicion": 44.5
+   "posicion": 48.6
   },
   {
    "query": "plazas tropa y marinería 2026",
@@ -2779,6 +2968,13 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 6
+  },
+  {
+   "query": "postulacion al ejercito",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 9
   },
   {
    "query": "preparación acceso a tropa",
@@ -2860,9 +3056,9 @@
   {
    "query": "prueba de aptitud tropa y marinería",
    "clics": 0,
-   "impresiones": 17,
+   "impresiones": 19,
    "ctr": 0,
-   "posicion": 50.4
+   "posicion": 50.3
   },
   {
    "query": "pruebas ejercito",
@@ -2895,9 +3091,9 @@
   {
    "query": "puedes entrar al ejercito con tatuajes",
    "clics": 0,
-   "impresiones": 5,
+   "impresiones": 6,
    "ctr": 0,
-   "posicion": 4.4
+   "posicion": 3.8
   },
   {
    "query": "puedes entrar al servicio militar con tatuajes",
@@ -2930,9 +3126,9 @@
   {
    "query": "puedo entrar al ejercito con tatuajes",
    "clics": 0,
-   "impresiones": 5,
+   "impresiones": 7,
    "ctr": 0,
-   "posicion": 4.4
+   "posicion": 4
   },
   {
    "query": "puedo entrar al ejército con tatuajes",
@@ -3007,7 +3203,7 @@
   {
    "query": "que es la legion",
    "clics": 0,
-   "impresiones": 64,
+   "impresiones": 65,
    "ctr": 0,
    "posicion": 8.0
   },
@@ -3049,7 +3245,7 @@
   {
    "query": "que hace la legion",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
    "posicion": 11
   },
@@ -3138,6 +3334,13 @@
    "posicion": 56
   },
   {
+   "query": "qué documentación llevar",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 8
+  },
+  {
    "query": "qué es la legión",
    "clics": 0,
    "impresiones": 8,
@@ -3178,6 +3381,13 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 47
+  },
+  {
+   "query": "reclutamiento 2027",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 11
   },
   {
    "query": "reclutamiento defensa cita previa",
@@ -3252,9 +3462,9 @@
   {
    "query": "reconocimiento médico tropa y marinería",
    "clics": 0,
-   "impresiones": 23,
+   "impresiones": 26,
    "ctr": 0,
-   "posicion": 34.2
+   "posicion": 34.5
   },
   {
    "query": "requisitos ejercito",
@@ -3294,9 +3504,9 @@
   {
    "query": "requisitos para el ejercito",
    "clics": 0,
-   "impresiones": 6,
+   "impresiones": 9,
    "ctr": 0,
-   "posicion": 53.3
+   "posicion": 49.8
   },
   {
    "query": "requisitos para el ejercito español",
@@ -3322,9 +3532,9 @@
   {
    "query": "requisitos para entrar al ejercito",
    "clics": 0,
-   "impresiones": 14,
+   "impresiones": 19,
    "ctr": 0,
-   "posicion": 60
+   "posicion": 62.4
   },
   {
    "query": "requisitos para entrar al ejercito de españa",
@@ -3336,9 +3546,9 @@
   {
    "query": "requisitos para entrar al ejercito español",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 41
+   "posicion": 36.7
   },
   {
    "query": "requisitos para entrar al ejército",
@@ -3357,9 +3567,9 @@
   {
    "query": "requisitos para entrar en el ejercito",
    "clics": 0,
-   "impresiones": 72,
+   "impresiones": 82,
    "ctr": 0,
-   "posicion": 68.6
+   "posicion": 67.6
   },
   {
    "query": "requisitos para entrar en el ejercito español",
@@ -3406,9 +3616,9 @@
   {
    "query": "requisitos para ingresar al ejercito",
    "clics": 0,
-   "impresiones": 11,
+   "impresiones": 12,
    "ctr": 0,
-   "posicion": 71.2
+   "posicion": 69.3
   },
   {
    "query": "requisitos para ingresar al ejercito español",
@@ -3418,11 +3628,18 @@
    "posicion": 57
   },
   {
+   "query": "requisitos para ir al ejercito",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 43
+  },
+  {
    "query": "requisitos para militar",
    "clics": 0,
-   "impresiones": 9,
+   "impresiones": 10,
    "ctr": 0,
-   "posicion": 56.1
+   "posicion": 54.7
   },
   {
    "query": "requisitos para reservistas del ejercito",
@@ -3441,9 +3658,16 @@
   {
    "query": "requisitos para ser militar en españa",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 66
+   "posicion": 63.3
+  },
+  {
+   "query": "requisitos para ser militar español",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 64
   },
   {
    "query": "requisitos para ser militar mujer en españa",
@@ -3490,16 +3714,16 @@
   {
    "query": "requisitos tropa y marineria",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 61
+   "posicion": 53.5
   },
   {
    "query": "requisitos tropa y marinería",
    "clics": 0,
-   "impresiones": 62,
+   "impresiones": 69,
    "ctr": 0,
-   "posicion": 66.7
+   "posicion": 64.1
   },
   {
    "query": "requisitos ume",
@@ -3546,9 +3770,23 @@
   {
    "query": "reservista",
    "clics": 0,
-   "impresiones": 8,
+   "impresiones": 9,
    "ctr": 0,
-   "posicion": 49.6
+   "posicion": 48.8
+  },
+  {
+   "query": "reservista del ejercito",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 45
+  },
+  {
+   "query": "reservista ejercito",
+   "clics": 0,
+   "impresiones": 2,
+   "ctr": 0,
+   "posicion": 45
   },
   {
    "query": "reservista españa",
@@ -3581,9 +3819,9 @@
   {
    "query": "reservista voluntario",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 64
+   "posicion": 50
   },
   {
    "query": "reservista voluntario 2026 españa",
@@ -3644,9 +3882,16 @@
   {
    "query": "reservistas del ejercito",
    "clics": 0,
+   "impresiones": 3,
+   "ctr": 0,
+   "posicion": 46
+  },
+  {
+   "query": "reservistas ejercito",
+   "clics": 0,
    "impresiones": 1,
    "ctr": 0,
-   "posicion": 42
+   "posicion": 37
   },
   {
    "query": "reservistas ejercito español",
@@ -3672,9 +3917,9 @@
   {
    "query": "reservistas voluntarios",
    "clics": 0,
-   "impresiones": 4,
+   "impresiones": 5,
    "ctr": 0,
-   "posicion": 15.5
+   "posicion": 27.6
   },
   {
    "query": "reservistas voluntarios 2025",
@@ -3719,11 +3964,18 @@
    "posicion": 3
   },
   {
+   "query": "se puede entrar a la marina con tatuajes 2026",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 5
+  },
+  {
    "query": "se puede entrar al ejercito con tatuajes",
    "clics": 0,
-   "impresiones": 6,
+   "impresiones": 7,
    "ctr": 0,
-   "posicion": 7.5
+   "posicion": 6.6
   },
   {
    "query": "se puede entrar al ejército con tatuajes",
@@ -3770,9 +4022,9 @@
   {
    "query": "se puede ser militar con tatuajes",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 8
+   "posicion": 4.5
   },
   {
    "query": "se puede ser militar en españa siendo extranjero",
@@ -3784,9 +4036,9 @@
   {
    "query": "se puede tener tatuajes para ser militar",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 9
+   "posicion": 28.5
   },
   {
    "query": "sedena convocatoria 2027",
@@ -3840,9 +4092,16 @@
   {
    "query": "servicio militar voluntario",
    "clics": 0,
-   "impresiones": 3,
+   "impresiones": 5,
    "ctr": 0,
-   "posicion": 45.7
+   "posicion": 39.2
+  },
+  {
+   "query": "servicio militar voluntario españa",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 41
   },
   {
    "query": "servicio militar voluntario españa 2026",
@@ -3850,6 +4109,13 @@
    "impresiones": 3,
    "ctr": 0,
    "posicion": 23
+  },
+  {
+   "query": "servicio voluntario militar",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 47
   },
   {
    "query": "si",
@@ -3959,9 +4225,9 @@
   {
    "query": "soldados paracaidistas",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 47
+   "posicion": 53.7
   },
   {
    "query": "soldados plazas",
@@ -3973,9 +4239,9 @@
   {
    "query": "soldados y marineros",
    "clics": 0,
-   "impresiones": 4,
+   "impresiones": 5,
    "ctr": 0,
-   "posicion": 18.5
+   "posicion": 18.6
   },
   {
    "query": "solicitar cita previa ejercito",
@@ -3990,6 +4256,13 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 27
+  },
+  {
+   "query": "solicitud cita previa tropa y marineria",
+   "clics": 0,
+   "impresiones": 2,
+   "ctr": 0,
+   "posicion": 36.5
   },
   {
    "query": "solicitud ejercito",
@@ -4043,9 +4316,9 @@
   {
    "query": "tatuajes",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 3
+   "posicion": 5
   },
   {
    "query": "tatuajes ejercito",
@@ -4090,6 +4363,13 @@
    "posicion": 1
   },
   {
+   "query": "tengo 35 años",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 4
+  },
+  {
    "query": "tengo un grado superior",
    "clics": 0,
    "impresiones": 1,
@@ -4106,9 +4386,9 @@
   {
    "query": "test de personalidad tropa y marinería",
    "clics": 0,
-   "impresiones": 35,
+   "impresiones": 38,
    "ctr": 0,
-   "posicion": 64.5
+   "posicion": 64.1
   },
   {
    "query": "test promoción interna militar",
@@ -4116,6 +4396,20 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 34
+  },
+  {
+   "query": "tierra",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 8
+  },
+  {
+   "query": "todo",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 4
   },
   {
    "query": "tropa",
@@ -4155,9 +4449,9 @@
   {
    "query": "tropa y marineria cita previa",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 30
+   "posicion": 33
   },
   {
    "query": "tropa y marinería",
@@ -4181,9 +4475,16 @@
    "posicion": 8
   },
   {
+   "query": "u m e",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 52
+  },
+  {
    "query": "ume",
    "clics": 0,
-   "impresiones": 22,
+   "impresiones": 23,
    "ctr": 0,
    "posicion": 57.9
   },
@@ -4193,6 +4494,13 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 9
+  },
+  {
+   "query": "ume alicante",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 1
   },
   {
    "query": "ume ejercito",
@@ -4232,9 +4540,23 @@
   {
    "query": "ume madrid",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 71
+   "posicion": 65
+  },
+  {
+   "query": "ume militar",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 60
+  },
+  {
+   "query": "ume militares",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 61
   },
   {
    "query": "ume que es",
@@ -4316,9 +4638,9 @@
   {
    "query": "unidad militar de emergencias",
    "clics": 0,
-   "impresiones": 6,
+   "impresiones": 7,
    "ctr": 0,
-   "posicion": 61.5
+   "posicion": 62
   },
   {
    "query": "unidad militar de emergencias (ume)",
@@ -4340,6 +4662,13 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 9
+  },
+  {
+   "query": "unidades militares",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 38
   },
   {
    "query": "urumedia org formarse",
@@ -4370,6 +4699,13 @@
    "posicion": 29
   },
   {
+   "query": "voluntario servicio militar",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 34
+  },
+  {
    "query": "voluntarios reservistas",
    "clics": 0,
    "impresiones": 3,
@@ -4389,6 +4725,13 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 7
+  },
+  {
+   "query": "y al ejercito",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 8
   },
   {
    "query": "y de aire",
@@ -4412,11 +4755,32 @@
    "posicion": 1
   },
   {
+   "query": "y en el ejército",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 3
+  },
+  {
    "query": "y en la cara",
    "clics": 0,
    "impresiones": 1,
    "ctr": 0,
    "posicion": 5
+  },
+  {
+   "query": "y militar",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 9
+  },
+  {
+   "query": "y para el ejército",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 3
   },
   {
    "query": "zapac",
@@ -4435,9 +4799,9 @@
   {
    "query": "zapadores paracaidistas",
    "clics": 0,
-   "impresiones": 31,
+   "impresiones": 35,
    "ctr": 0,
-   "posicion": 18.0
+   "posicion": 17
   },
   {
    "query": "zapsac",
@@ -4492,169 +4856,169 @@
  "paginas": [
   {
    "page": "https://orientacionmilitar.com/blog/calendario-tropa-y-marineria/",
-   "clics": 22,
-   "impresiones": 1570,
+   "clics": 25,
+   "impresiones": 1752,
    "ctr": 1.4,
-   "posicion": 6.9
+   "posicion": 7.0
   },
   {
    "page": "https://orientacionmilitar.com/blog/ezapac-zapadores-paracaidistas/",
    "clics": 12,
-   "impresiones": 1553,
-   "ctr": 0.8,
-   "posicion": 7.5
+   "impresiones": 1721,
+   "ctr": 0.7,
+   "posicion": 7.4
+  },
+  {
+   "page": "https://orientacionmilitar.com/",
+   "clics": 10,
+   "impresiones": 45,
+   "ctr": 22.2,
+   "posicion": 4.4
   },
   {
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 9,
-   "impresiones": 1298,
-   "ctr": 0.7,
-   "posicion": 36.7
-  },
-  {
-   "page": "https://orientacionmilitar.com/",
-   "clics": 8,
-   "impresiones": 42,
-   "ctr": 19.0,
-   "posicion": 4.3
+   "impresiones": 1433,
+   "ctr": 0.6,
+   "posicion": 36.3
   },
   {
    "page": "https://orientacionmilitar.com/blog/la-legion-ejercito-como-entrar/",
    "clics": 8,
-   "impresiones": 996,
-   "ctr": 0.8,
-   "posicion": 11.7
+   "impresiones": 1123,
+   "ctr": 0.7,
+   "posicion": 11.6
   },
   {
    "page": "https://orientacionmilitar.com/blog/extranjeros-ejercito-espanol/",
    "clics": 6,
-   "impresiones": 821,
+   "impresiones": 900,
    "ctr": 0.7,
-   "posicion": 4.7
+   "posicion": 4.8
   },
   {
    "page": "https://orientacionmilitar.com/blog/promocion-interna-suboficial-tropa/",
    "clics": 6,
-   "impresiones": 286,
-   "ctr": 2.1,
-   "posicion": 6.2
+   "impresiones": 324,
+   "ctr": 1.9,
+   "posicion": 5.9
   },
   {
    "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
    "clics": 5,
-   "impresiones": 950,
+   "impresiones": 1025,
    "ctr": 0.5,
-   "posicion": 15.7
+   "posicion": 16.1
   },
   {
    "page": "https://orientacionmilitar.com/blog/compromiso-inicial-larga-duracion-ejercito/",
    "clics": 5,
-   "impresiones": 124,
-   "ctr": 4.0,
+   "impresiones": 128,
+   "ctr": 3.9,
    "posicion": 5.4
+  },
+  {
+   "page": "https://orientacionmilitar.com/blog/plazas-reservadas-militares-guardia-civil-policia/",
+   "clics": 3,
+   "impresiones": 246,
+   "ctr": 1.2,
+   "posicion": 12.5
   },
   {
    "page": "https://orientacionmilitar.com/blog/que-llevar-al-cefot/",
    "clics": 3,
-   "impresiones": 294,
-   "ctr": 1.0,
-   "posicion": 8.7
+   "impresiones": 317,
+   "ctr": 0.9,
+   "posicion": 8.6
   },
   {
    "page": "https://orientacionmilitar.com/calculadora-imc-ejercito/",
    "clics": 3,
-   "impresiones": 279,
-   "ctr": 1.1,
-   "posicion": 5.5
+   "impresiones": 325,
+   "ctr": 0.9,
+   "posicion": 5.6
   },
   {
    "page": "https://orientacionmilitar.com/blog/como-elegir-plazas-tropa-y-marineria/",
    "clics": 2,
-   "impresiones": 176,
+   "impresiones": 189,
    "ctr": 1.1,
-   "posicion": 10.1
-  },
-  {
-   "page": "https://orientacionmilitar.com/blog/plazas-reservadas-militares-guardia-civil-policia/",
-   "clics": 2,
-   "impresiones": 227,
-   "ctr": 0.9,
-   "posicion": 13.0
+   "posicion": 9.6
   },
   {
    "page": "https://orientacionmilitar.com/blog/prueba-de-aptitudes-tropa-y-marineria/",
    "clics": 2,
-   "impresiones": 104,
-   "ctr": 1.9,
-   "posicion": 36.1
+   "impresiones": 114,
+   "ctr": 1.8,
+   "posicion": 35.6
+  },
+  {
+   "page": "https://orientacionmilitar.com/blog/reconocimiento-medico-tropa-y-marineria/",
+   "clics": 2,
+   "impresiones": 337,
+   "ctr": 0.6,
+   "posicion": 9.4
   },
   {
    "page": "https://orientacionmilitar.com/blog/tatuajes-ejercito/",
    "clics": 2,
-   "impresiones": 542,
-   "ctr": 0.4,
-   "posicion": 6.5
+   "impresiones": 591,
+   "ctr": 0.3,
+   "posicion": 6.4
   },
   {
    "page": "https://orientacionmilitar.com/blog/",
    "clics": 1,
-   "impresiones": 70,
-   "ctr": 1.4,
-   "posicion": 32.5
+   "impresiones": 82,
+   "ctr": 1.2,
+   "posicion": 33.1
   },
   {
    "page": "https://orientacionmilitar.com/blog/cita-previa-tropa-y-marineria/",
    "clics": 1,
-   "impresiones": 140,
-   "ctr": 0.7,
-   "posicion": 18.3
+   "impresiones": 160,
+   "ctr": 0.6,
+   "posicion": 18.8
   },
   {
    "page": "https://orientacionmilitar.com/blog/que-es-el-cefot/",
    "clics": 1,
-   "impresiones": 152,
-   "ctr": 0.7,
-   "posicion": 6.4
-  },
-  {
-   "page": "https://orientacionmilitar.com/blog/reconocimiento-medico-tropa-y-marineria/",
-   "clics": 1,
-   "impresiones": 303,
-   "ctr": 0.3,
-   "posicion": 9.6
+   "impresiones": 174,
+   "ctr": 0.6,
+   "posicion": 6.5
   },
   {
    "page": "https://orientacionmilitar.com/blog/requisitos-tropa-y-marineria/",
    "clics": 1,
-   "impresiones": 396,
-   "ctr": 0.3,
+   "impresiones": 425,
+   "ctr": 0.2,
    "posicion": 39.1
   },
   {
    "page": "https://orientacionmilitar.com/blog/reservista-voluntario-fuerzas-armadas/",
    "clics": 1,
-   "impresiones": 389,
-   "ctr": 0.3,
-   "posicion": 15.4
+   "impresiones": 415,
+   "ctr": 0.2,
+   "posicion": 15.9
   },
   {
    "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/",
    "clics": 1,
-   "impresiones": 256,
-   "ctr": 0.4,
-   "posicion": 28.4
+   "impresiones": 290,
+   "ctr": 0.3,
+   "posicion": 27.7
   },
   {
    "page": "https://orientacionmilitar.com/unidades/",
    "clics": 1,
-   "impresiones": 49,
-   "ctr": 2.0,
-   "posicion": 8.1
+   "impresiones": 54,
+   "ctr": 1.9,
+   "posicion": 8.7
   },
   {
    "page": "https://orientacionmilitar.com/blog/edad-maxima-ejercito/",
    "clics": 0,
-   "impresiones": 821,
+   "impresiones": 867,
    "ctr": 0,
    "posicion": 7.5
   },
@@ -4668,16 +5032,16 @@
   {
    "page": "https://orientacionmilitar.com/blog/ezapac-zapadores-paracaidistas/#donde-esta-y-de-quien-depende",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 6
+   "posicion": 8.7
   },
   {
    "page": "https://orientacionmilitar.com/blog/ezapac-zapadores-paracaidistas/#que-es-el-ezapac-y-que-hace",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 6
+   "posicion": 8.7
   },
   {
    "page": "https://orientacionmilitar.com/blog/ezapac-zapadores-paracaidistas/#un-poco-de-historia",
@@ -4689,9 +5053,9 @@
   {
    "page": "https://orientacionmilitar.com/blog/infanteria-de-marina-como-entrar/",
    "clics": 0,
-   "impresiones": 29,
+   "impresiones": 33,
    "ctr": 0,
-   "posicion": 7.8
+   "posicion": 7.9
   },
   {
    "page": "https://orientacionmilitar.com/blog/lista-seleccionados-tropa-y-marineria/",
@@ -4710,37 +5074,37 @@
   {
    "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/#donde-esta-la-ume-sus-batallones-y-bases",
    "clics": 0,
-   "impresiones": 3,
+   "impresiones": 4,
    "ctr": 0,
    "posicion": 8
   },
   {
    "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/#que-es-la-ume-y-cuando-se-creo",
    "clics": 0,
-   "impresiones": 3,
+   "impresiones": 4,
    "ctr": 0,
    "posicion": 8
   },
   {
    "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/#que-formacion-se-recibe-al-llegar-a-la-ume",
    "clics": 0,
-   "impresiones": 3,
+   "impresiones": 4,
    "ctr": 0,
    "posicion": 8
   },
   {
    "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/#que-hace-la-ume",
    "clics": 0,
-   "impresiones": 3,
+   "impresiones": 4,
    "ctr": 0,
    "posicion": 8
   },
   {
    "page": "https://orientacionmilitar.com/calculadora-edad-ejercito/",
    "clics": 0,
-   "impresiones": 106,
+   "impresiones": 115,
    "ctr": 0,
-   "posicion": 10.8
+   "posicion": 10.6
   }
  ],
  "consulta_pagina": [
@@ -4748,17 +5112,17 @@
    "query": "ezapac",
    "page": "https://orientacionmilitar.com/blog/ezapac-zapadores-paracaidistas/",
    "clics": 3,
-   "impresiones": 644,
-   "ctr": 0.5,
-   "posicion": 7.9
+   "impresiones": 721,
+   "ctr": 0.4,
+   "posicion": 7.8
   },
   {
    "query": "oposiciones ejercito",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 3,
-   "impresiones": 71,
-   "ctr": 4.2,
-   "posicion": 55.4
+   "impresiones": 73,
+   "ctr": 4.1,
+   "posicion": 54.1
   },
   {
    "query": "orientacion militar",
@@ -4772,9 +5136,9 @@
    "query": "imc ejercito",
    "page": "https://orientacionmilitar.com/calculadora-imc-ejercito/",
    "clics": 2,
-   "impresiones": 6,
-   "ctr": 33.3,
-   "posicion": 4.5
+   "impresiones": 7,
+   "ctr": 28.6,
+   "posicion": 5
   },
   {
    "query": "oposiciones militar",
@@ -4812,25 +5176,25 @@
    "query": "plazas ejercito 2027",
    "page": "https://orientacionmilitar.com/blog/calendario-tropa-y-marineria/",
    "clics": 1,
-   "impresiones": 8,
-   "ctr": 12.5,
-   "posicion": 6.4
+   "impresiones": 13,
+   "ctr": 7.7,
+   "posicion": 7.6
   },
   {
    "query": "reservista voluntario 2026",
    "page": "https://orientacionmilitar.com/blog/reservista-voluntario-fuerzas-armadas/",
    "clics": 1,
-   "impresiones": 16,
-   "ctr": 6.2,
-   "posicion": 6.4
+   "impresiones": 17,
+   "ctr": 5.9,
+   "posicion": 6.5
   },
   {
    "query": "vacantes ume 2026",
    "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/",
    "clics": 1,
-   "impresiones": 6,
-   "ctr": 16.7,
-   "posicion": 7
+   "impresiones": 8,
+   "ctr": 12.5,
+   "posicion": 7.2
   },
   {
    "query": "1 ciclo tropa y marineria 2017",
@@ -4881,6 +5245,14 @@
    "posicion": 11
   },
   {
+   "query": "acceso a ejercito",
+   "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 31
+  },
+  {
    "query": "acceso a oficiales",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
@@ -4916,9 +5288,9 @@
    "query": "acceso ejercito",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 48
+   "posicion": 44.5
   },
   {
    "query": "acceso oficiales ejercito",
@@ -4961,6 +5333,14 @@
    "posicion": 11
   },
   {
+   "query": "alistamiento ejercito",
+   "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 27
+  },
+  {
    "query": "alistamiento ejercito español",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
@@ -4988,9 +5368,9 @@
    "query": "alistamiento militar",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 5,
+   "impresiones": 6,
    "ctr": 0,
-   "posicion": 48
+   "posicion": 46.2
   },
   {
    "query": "alistarme al ejercito",
@@ -4999,6 +5379,14 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 36
+  },
+  {
+   "query": "alistarme en el ejercito",
+   "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 37
   },
   {
    "query": "alistarse a la legion",
@@ -5012,9 +5400,9 @@
    "query": "alistarse al ejercito",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 4,
+   "impresiones": 5,
    "ctr": 0,
-   "posicion": 42.8
+   "posicion": 38.2
   },
   {
    "query": "alistarse al ejercito español",
@@ -5028,9 +5416,9 @@
    "query": "alistarse ejercito",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 13,
+   "impresiones": 14,
    "ctr": 0,
-   "posicion": 56.2
+   "posicion": 54.3
   },
   {
    "query": "alistarse ejercito español",
@@ -5052,33 +5440,33 @@
    "query": "alistarse en el ejercito",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 11,
+   "impresiones": 12,
    "ctr": 0,
-   "posicion": 44.5
+   "posicion": 42.9
   },
   {
    "query": "alistarse en el ejercito español",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 6,
+   "impresiones": 8,
    "ctr": 0,
-   "posicion": 46.8
+   "posicion": 47
   },
   {
    "query": "alistarse en la legion",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 3,
+   "impresiones": 4,
    "ctr": 0,
-   "posicion": 40.3
+   "posicion": 37.2
   },
   {
    "query": "alistarse en la legion",
    "page": "https://orientacionmilitar.com/blog/la-legion-ejercito-como-entrar/",
    "clics": 0,
-   "impresiones": 10,
+   "impresiones": 12,
    "ctr": 0,
-   "posicion": 55.3
+   "posicion": 50
   },
   {
    "query": "alistarse fuerzas armadas",
@@ -5097,12 +5485,20 @@
    "posicion": 38.7
   },
   {
+   "query": "apendice 8 tropa y marineria",
+   "page": "https://orientacionmilitar.com/blog/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 45
+  },
+  {
    "query": "apuntarse al ejercito",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 7,
+   "impresiones": 8,
    "ctr": 0,
-   "posicion": 53.1
+   "posicion": 50.6
   },
   {
    "query": "apuntarse al ejercito",
@@ -5127,6 +5523,14 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 3
+  },
+  {
+   "query": "argentina no?",
+   "page": "https://orientacionmilitar.com/blog/extranjeros-ejercito-espanol/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 5
   },
   {
    "query": "ascender a oficial ejército",
@@ -5180,9 +5584,9 @@
    "query": "baremo tropa y marinería",
    "page": "https://orientacionmilitar.com/blog/",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 4,
    "ctr": 0,
-   "posicion": 76.5
+   "posicion": 73.5
   },
   {
    "query": "base el principe",
@@ -5212,9 +5616,9 @@
    "query": "base principe",
    "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
    "clics": 0,
-   "impresiones": 62,
+   "impresiones": 67,
    "ctr": 0,
-   "posicion": 14.2
+   "posicion": 14.4
   },
   {
    "query": "base principe bripac",
@@ -5276,9 +5680,9 @@
    "query": "brigada almogávares vi de paracaidistas",
    "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 4,
    "ctr": 0,
-   "posicion": 40
+   "posicion": 20.8
   },
   {
    "query": "brigada de paracaidistas",
@@ -5292,9 +5696,9 @@
    "query": "brigada paracaidista",
    "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
    "clics": 0,
-   "impresiones": 13,
+   "impresiones": 14,
    "ctr": 0,
-   "posicion": 28.2
+   "posicion": 29.2
   },
   {
    "query": "brigada paracaidista alcantarilla",
@@ -5324,25 +5728,25 @@
    "query": "brigada paracaidista madrid",
    "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
    "clics": 0,
-   "impresiones": 4,
+   "impresiones": 5,
    "ctr": 0,
-   "posicion": 26.8
+   "posicion": 27.4
   },
   {
    "query": "brigada paracaidista murcia",
    "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 43
+   "posicion": 42.7
   },
   {
    "query": "brigada paracaidista paracuellos",
    "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 32
+   "posicion": 29.3
   },
   {
    "query": "brigada paracaidista paracuellos del jarama",
@@ -5356,9 +5760,9 @@
    "query": "brigada paracaidistas",
    "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
    "clics": 0,
-   "impresiones": 6,
+   "impresiones": 10,
    "ctr": 0,
-   "posicion": 39.5
+   "posicion": 38.5
   },
   {
    "query": "brigadas paracaidistas",
@@ -5388,9 +5792,9 @@
    "query": "bripac",
    "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
    "clics": 0,
-   "impresiones": 76,
+   "impresiones": 77,
    "ctr": 0,
-   "posicion": 10.5
+   "posicion": 10.6
   },
   {
    "query": "bripac alcantarilla",
@@ -5404,15 +5808,15 @@
    "query": "bripac como llegar",
    "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
    "clics": 0,
-   "impresiones": 3,
+   "impresiones": 4,
    "ctr": 0,
-   "posicion": 10.3
+   "posicion": 9.8
   },
   {
    "query": "bripac donde esta",
    "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
    "posicion": 11
   },
@@ -5428,33 +5832,33 @@
    "query": "bripac madrid",
    "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 29
+   "posicion": 28.3
   },
   {
    "query": "bripac murcia",
    "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 4,
    "ctr": 0,
-   "posicion": 36
+   "posicion": 45
   },
   {
    "query": "bripac paracuellos",
    "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 39.5
+   "posicion": 43.7
   },
   {
    "query": "bripac que es",
    "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
    "clics": 0,
-   "impresiones": 10,
+   "impresiones": 11,
    "ctr": 0,
-   "posicion": 10.6
+   "posicion": 12.3
   },
   {
    "query": "bripac valencia",
@@ -5537,12 +5941,20 @@
    "posicion": 70
   },
   {
+   "query": "carrera militar en españa",
+   "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 57
+  },
+  {
    "query": "carrera militar españa",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 44.5
+   "posicion": 46
   },
   {
    "query": "carreras ejercito",
@@ -5596,9 +6008,9 @@
    "query": "cita previa ejercito",
    "page": "https://orientacionmilitar.com/blog/cita-previa-tropa-y-marineria/",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 16
+   "posicion": 14.7
   },
   {
    "query": "cita previa fuerzas armadas",
@@ -5620,9 +6032,9 @@
    "query": "cita previa reclutamiento",
    "page": "https://orientacionmilitar.com/blog/cita-previa-tropa-y-marineria/",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 23
+   "posicion": 20.5
   },
   {
    "query": "cita previa reservista voluntario 2026",
@@ -5644,17 +6056,25 @@
    "query": "cita previa tropa y marineria",
    "page": "https://orientacionmilitar.com/blog/cita-previa-tropa-y-marineria/",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 4,
    "ctr": 0,
-   "posicion": 26
+   "posicion": 25.5
+  },
+  {
+   "query": "cita previa tropa y marineria 2026",
+   "page": "https://orientacionmilitar.com/blog/cita-previa-tropa-y-marineria/",
+   "clics": 0,
+   "impresiones": 4,
+   "ctr": 0,
+   "posicion": 31.8
   },
   {
    "query": "cita previa tropa y marinería",
    "page": "https://orientacionmilitar.com/blog/cita-previa-tropa-y-marineria/",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 4,
    "ctr": 0,
-   "posicion": 33
+   "posicion": 29.8
   },
   {
    "query": "cita previa tropa y marinería 2026",
@@ -5676,9 +6096,9 @@
    "query": "cita tropa y marineria",
    "page": "https://orientacionmilitar.com/blog/",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 30
+   "posicion": 29
   },
   {
    "query": "cita tropa y marineria",
@@ -5687,6 +6107,14 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 94
+  },
+  {
+   "query": "cita tropa y marineria 2026",
+   "page": "https://orientacionmilitar.com/blog/cita-previa-tropa-y-marineria/",
+   "clics": 0,
+   "impresiones": 2,
+   "ctr": 0,
+   "posicion": 45
   },
   {
    "query": "citas militares",
@@ -5735,6 +6163,14 @@
    "impresiones": 2,
    "ctr": 0,
    "posicion": 21
+  },
+  {
+   "query": "como accedo",
+   "page": "https://orientacionmilitar.com/blog/ezapac-zapadores-paracaidistas/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 9
   },
   {
    "query": "como alistarse al ejercito español",
@@ -5812,9 +6248,9 @@
    "query": "como entrar al ejercito",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 65.5
+   "posicion": 67
   },
   {
    "query": "como entrar al ejercito",
@@ -5852,9 +6288,17 @@
    "query": "como entrar en el ejercito",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 7,
    "ctr": 0,
-   "posicion": 60.5
+   "posicion": 51.9
+  },
+  {
+   "query": "como entrar en el ejercito",
+   "page": "https://orientacionmilitar.com/blog/requisitos-tropa-y-marineria/",
+   "clics": 0,
+   "impresiones": 3,
+   "ctr": 0,
+   "posicion": 38.7
   },
   {
    "query": "como entrar en la legion española",
@@ -5876,9 +6320,9 @@
    "query": "como entrar en la ume",
    "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/",
    "clics": 0,
-   "impresiones": 8,
+   "impresiones": 9,
    "ctr": 0,
-   "posicion": 41.4
+   "posicion": 40.9
   },
   {
    "query": "como es ser militar",
@@ -5892,9 +6336,9 @@
    "query": "como ingresar al ejercito",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 10,
+   "impresiones": 11,
    "ctr": 0,
-   "posicion": 66.1
+   "posicion": 63.8
   },
   {
    "query": "como ingresar al ejercito español",
@@ -6004,9 +6448,9 @@
    "query": "como ser militar en españa",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 5,
+   "impresiones": 7,
    "ctr": 0,
-   "posicion": 50.6
+   "posicion": 50.1
   },
   {
    "query": "como ser reservista voluntario",
@@ -6060,9 +6504,9 @@
    "query": "convocatoria ejercito 2027",
    "page": "https://orientacionmilitar.com/blog/calendario-tropa-y-marineria/",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 3
+   "posicion": 30
   },
   {
    "query": "convocatoria escuelas militares 2027",
@@ -6172,9 +6616,9 @@
    "query": "convocatoria tropa y marineria 2027",
    "page": "https://orientacionmilitar.com/blog/calendario-tropa-y-marineria/",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 42.5
+   "posicion": 42.3
   },
   {
    "query": "convocatoria tropa y marinería 2025",
@@ -6188,9 +6632,9 @@
    "query": "convocatoria tropa y marinería 2027",
    "page": "https://orientacionmilitar.com/blog/calendario-tropa-y-marineria/",
    "clics": 0,
-   "impresiones": 3,
+   "impresiones": 4,
    "ctr": 0,
-   "posicion": 4.3
+   "posicion": 4.2
   },
   {
    "query": "convocatorias ejercito",
@@ -6372,9 +6816,9 @@
    "query": "cuando son las convocatorias para el ejercito 2027",
    "page": "https://orientacionmilitar.com/blog/calendario-tropa-y-marineria/",
    "clics": 0,
-   "impresiones": 9,
+   "impresiones": 11,
    "ctr": 0,
-   "posicion": 6.4
+   "posicion": 7.3
   },
   {
    "query": "cuando son las inscripciones para el ejercito 2027",
@@ -6457,12 +6901,20 @@
    "posicion": 45
   },
   {
+   "query": "de donde son los legionarios",
+   "page": "https://orientacionmilitar.com/blog/la-legion-ejercito-como-entrar/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 32
+  },
+  {
    "query": "de quien depende la ume",
    "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 40
+   "posicion": 48
   },
   {
    "query": "destinos ejercito",
@@ -6479,6 +6931,14 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 6
+  },
+  {
+   "query": "dimelos",
+   "page": "https://orientacionmilitar.com/blog/que-llevar-al-cefot/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 4
   },
   {
    "query": "donde esta el cuartel de la legion",
@@ -6500,17 +6960,17 @@
    "query": "donde esta la legion",
    "page": "https://orientacionmilitar.com/blog/la-legion-ejercito-como-entrar/",
    "clics": 0,
-   "impresiones": 28,
+   "impresiones": 29,
    "ctr": 0,
-   "posicion": 6.0
+   "posicion": 5.9
   },
   {
    "query": "donde esta la legion en españa",
    "page": "https://orientacionmilitar.com/blog/la-legion-ejercito-como-entrar/",
    "clics": 0,
-   "impresiones": 40,
+   "impresiones": 49,
    "ctr": 0,
-   "posicion": 9.5
+   "posicion": 8.7
   },
   {
    "query": "donde estan los cuarteles de la legion española",
@@ -6548,9 +7008,9 @@
    "query": "donde está la legión española",
    "page": "https://orientacionmilitar.com/blog/la-legion-ejercito-como-entrar/",
    "clics": 0,
-   "impresiones": 8,
+   "impresiones": 11,
    "ctr": 0,
-   "posicion": 8.2
+   "posicion": 12.8
   },
   {
    "query": "donde hay legion en españa",
@@ -6588,9 +7048,9 @@
    "query": "día de las fuerzas armadas 2027",
    "page": "https://orientacionmilitar.com/blog/calendario-tropa-y-marineria/",
    "clics": 0,
-   "impresiones": 3,
+   "impresiones": 4,
    "ctr": 0,
-   "posicion": 17.3
+   "posicion": 23.8
   },
   {
    "query": "ecuador",
@@ -6625,12 +7085,28 @@
    "posicion": 43
   },
   {
+   "query": "edad maxima reservista voluntario",
+   "page": "https://orientacionmilitar.com/calculadora-edad-ejercito/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 10
+  },
+  {
    "query": "edad militar",
    "page": "https://orientacionmilitar.com/calculadora-edad-ejercito/",
    "clics": 0,
    "impresiones": 5,
    "ctr": 0,
    "posicion": 34
+  },
+  {
+   "query": "edad máxima para entrar en el ejercito",
+   "page": "https://orientacionmilitar.com/calculadora-edad-ejercito/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 27
   },
   {
    "query": "edad máxima para entrar en el ejército español",
@@ -6708,9 +7184,9 @@
    "query": "ejercito entrar",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 73.5
+   "posicion": 57.3
   },
   {
    "query": "ejercito español alistarse",
@@ -6724,9 +7200,9 @@
    "query": "ejercito español requisitos",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 56
+   "posicion": 69
   },
   {
    "query": "ejercito español requisitos",
@@ -6788,9 +7264,9 @@
    "query": "ejército español requisitos",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 62
+   "posicion": 50
   },
   {
    "query": "ejército español requisitos",
@@ -6932,9 +7408,9 @@
    "query": "entrar al ejercito",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 60
+   "posicion": 44
   },
   {
    "query": "entrar al ejercito",
@@ -6951,6 +7427,14 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 4
+  },
+  {
+   "query": "entrar al servicio militar",
+   "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 6
   },
   {
    "query": "entrar como oficial en el ejército español",
@@ -6972,9 +7456,17 @@
    "query": "entrar en el ejercito",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
+   "impresiones": 2,
+   "ctr": 0,
+   "posicion": 33.5
+  },
+  {
+   "query": "entrar en el ejercito español",
+   "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
+   "clics": 0,
    "impresiones": 1,
    "ctr": 0,
-   "posicion": 32
+   "posicion": 46
   },
   {
    "query": "entrar en el ejercito español requisitos",
@@ -7004,17 +7496,17 @@
    "query": "escuadron de zapadores paracaidistas",
    "page": "https://orientacionmilitar.com/blog/ezapac-zapadores-paracaidistas/",
    "clics": 0,
-   "impresiones": 6,
+   "impresiones": 7,
    "ctr": 0,
-   "posicion": 21.5
+   "posicion": 19.9
   },
   {
    "query": "escuadrón de zapadores paracaidistas",
    "page": "https://orientacionmilitar.com/blog/ezapac-zapadores-paracaidistas/",
    "clics": 0,
-   "impresiones": 26,
+   "impresiones": 27,
    "ctr": 0,
-   "posicion": 11.5
+   "posicion": 11.4
   },
   {
    "query": "escuadrón de zapadores paracaidistas (ezapac)",
@@ -7081,6 +7573,22 @@
    "posicion": 3
   },
   {
+   "query": "ezapac",
+   "page": "https://orientacionmilitar.com/blog/ezapac-zapadores-paracaidistas/#donde-esta-y-de-quien-depende",
+   "clics": 0,
+   "impresiones": 2,
+   "ctr": 0,
+   "posicion": 10
+  },
+  {
+   "query": "ezapac",
+   "page": "https://orientacionmilitar.com/blog/ezapac-zapadores-paracaidistas/#que-es-el-ezapac-y-que-hace",
+   "clics": 0,
+   "impresiones": 2,
+   "ctr": 0,
+   "posicion": 10
+  },
+  {
    "query": "ezapac alcantarilla",
    "page": "https://orientacionmilitar.com/blog/ezapac-zapadores-paracaidistas/",
    "clics": 0,
@@ -7092,25 +7600,25 @@
    "query": "ezapac ejercito del aire",
    "page": "https://orientacionmilitar.com/blog/ezapac-zapadores-paracaidistas/",
    "clics": 0,
-   "impresiones": 79,
+   "impresiones": 86,
    "ctr": 0,
-   "posicion": 9.7
+   "posicion": 9.5
   },
   {
    "query": "ezapac españa",
    "page": "https://orientacionmilitar.com/blog/ezapac-zapadores-paracaidistas/",
    "clics": 0,
-   "impresiones": 20,
+   "impresiones": 24,
    "ctr": 0,
-   "posicion": 7.6
+   "posicion": 7.7
   },
   {
    "query": "ezapac que es",
    "page": "https://orientacionmilitar.com/blog/ezapac-zapadores-paracaidistas/",
    "clics": 0,
-   "impresiones": 10,
+   "impresiones": 13,
    "ctr": 0,
-   "posicion": 9
+   "posicion": 9.2
   },
   {
    "query": "ezepac",
@@ -7124,9 +7632,9 @@
    "query": "ezpac",
    "page": "https://orientacionmilitar.com/blog/ezapac-zapadores-paracaidistas/",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 51
+   "posicion": 35.7
   },
   {
    "query": "familiar",
@@ -7143,6 +7651,22 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 6
+  },
+  {
+   "query": "feindef 2027",
+   "page": "https://orientacionmilitar.com/blog/calendario-tropa-y-marineria/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 4
+  },
+  {
+   "query": "ffaa españa",
+   "page": "https://orientacionmilitar.com/blog/extranjeros-ejercito-espanol/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 5
   },
   {
    "query": "ficha de cobro ejercito 2026",
@@ -7228,9 +7752,9 @@
    "query": "ideario paracaidista",
    "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
    "clics": 0,
-   "impresiones": 9,
+   "impresiones": 11,
    "ctr": 0,
-   "posicion": 41
+   "posicion": 40.2
   },
   {
    "query": "if i have dual citizenship",
@@ -7244,17 +7768,17 @@
    "query": "imc militar",
    "page": "https://orientacionmilitar.com/calculadora-imc-ejercito/",
    "clics": 0,
-   "impresiones": 3,
+   "impresiones": 5,
    "ctr": 0,
-   "posicion": 4.7
+   "posicion": 6.8
   },
   {
    "query": "imc para entrar al ejercito",
    "page": "https://orientacionmilitar.com/calculadora-imc-ejercito/",
    "clics": 0,
-   "impresiones": 11,
+   "impresiones": 14,
    "ctr": 0,
-   "posicion": 9.4
+   "posicion": 9.6
   },
   {
    "query": "imc soldiers",
@@ -7292,17 +7816,17 @@
    "query": "infanteria paracaidista",
    "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
    "clics": 0,
-   "impresiones": 5,
+   "impresiones": 6,
    "ctr": 0,
-   "posicion": 10.6
+   "posicion": 10.3
   },
   {
    "query": "ingresar al ejercito",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 10,
+   "impresiones": 11,
    "ctr": 0,
-   "posicion": 46.9
+   "posicion": 45
   },
   {
    "query": "ingresar en el ejercito",
@@ -7340,9 +7864,9 @@
    "query": "ingreso al ejercito",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 10,
+   "impresiones": 14,
    "ctr": 0,
-   "posicion": 51.1
+   "posicion": 45
   },
   {
    "query": "ingreso al ejército",
@@ -7380,9 +7904,9 @@
    "query": "ingreso en el ejercito",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 6,
    "ctr": 0,
-   "posicion": 59
+   "posicion": 44.3
   },
   {
    "query": "ingreso en el ejercito español",
@@ -7396,9 +7920,9 @@
    "query": "ingreso en las fuerzas armadas",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 12,
+   "impresiones": 16,
    "ctr": 0,
-   "posicion": 62.5
+   "posicion": 56.6
   },
   {
    "query": "ingreso fuerzas armadas",
@@ -7412,9 +7936,9 @@
    "query": "ingreso fuerzas armadas",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 13,
+   "impresiones": 15,
    "ctr": 0,
-   "posicion": 53.5
+   "posicion": 51.3
   },
   {
    "query": "ingreso fuerzas armadas",
@@ -7444,17 +7968,17 @@
    "query": "inscripcion militar",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 10,
+   "impresiones": 11,
    "ctr": 0,
-   "posicion": 36.7
+   "posicion": 33.5
   },
   {
    "query": "inscripciones militar 2027",
    "page": "https://orientacionmilitar.com/blog/calendario-tropa-y-marineria/",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 10
+   "posicion": 9
   },
   {
    "query": "inscripciones para el ejercito",
@@ -7500,9 +8024,9 @@
    "query": "la legion",
    "page": "https://orientacionmilitar.com/blog/la-legion-ejercito-como-entrar/",
    "clics": 0,
-   "impresiones": 22,
+   "impresiones": 23,
    "ctr": 0,
-   "posicion": 28.4
+   "posicion": 28.1
   },
   {
    "query": "la legion donde esta",
@@ -7524,9 +8048,17 @@
    "query": "la legión",
    "page": "https://orientacionmilitar.com/blog/la-legion-ejercito-como-entrar/",
    "clics": 0,
-   "impresiones": 13,
+   "impresiones": 15,
    "ctr": 0,
-   "posicion": 24.5
+   "posicion": 23.2
+  },
+  {
+   "query": "la ume",
+   "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 47
   },
   {
    "query": "la ume en madrid",
@@ -7580,9 +8112,9 @@
    "query": "legion",
    "page": "https://orientacionmilitar.com/blog/la-legion-ejercito-como-entrar/",
    "clics": 0,
-   "impresiones": 27,
+   "impresiones": 38,
    "ctr": 0,
-   "posicion": 27.4
+   "posicion": 24.8
   },
   {
    "query": "legion almeria",
@@ -7604,9 +8136,9 @@
    "query": "legion española requisitos",
    "page": "https://orientacionmilitar.com/blog/la-legion-ejercito-como-entrar/",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 61
+   "posicion": 42.3
   },
   {
    "query": "legion militar",
@@ -7633,6 +8165,22 @@
    "posicion": 59.5
   },
   {
+   "query": "legionario paracaidista",
+   "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 42
+  },
+  {
+   "query": "legionarios paracaidistas",
+   "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 38
+  },
+  {
    "query": "legiones",
    "page": "https://orientacionmilitar.com/blog/la-legion-ejercito-como-entrar/",
    "clics": 0,
@@ -7644,17 +8192,17 @@
    "query": "legión",
    "page": "https://orientacionmilitar.com/blog/la-legion-ejercito-como-entrar/",
    "clics": 0,
-   "impresiones": 31,
+   "impresiones": 52,
    "ctr": 0,
-   "posicion": 26.7
+   "posicion": 20.8
   },
   {
    "query": "legión española requisitos",
    "page": "https://orientacionmilitar.com/blog/la-legion-ejercito-como-entrar/",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 48
+   "posicion": 37
   },
   {
    "query": "ley de tropa y marineria",
@@ -7713,6 +8261,14 @@
    "posicion": 4
   },
   {
+   "query": "mexicano",
+   "page": "https://orientacionmilitar.com/blog/extranjeros-ejercito-espanol/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 2
+  },
+  {
    "query": "mido 1,50",
    "page": "https://orientacionmilitar.com/calculadora-imc-ejercito/",
    "clics": 0,
@@ -7729,6 +8285,14 @@
    "posicion": 50
   },
   {
+   "query": "mili voluntaria en españa",
+   "page": "https://orientacionmilitar.com/blog/reservista-voluntario-fuerzas-armadas/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 63
+  },
+  {
    "query": "militar",
    "page": "https://orientacionmilitar.com/blog/reconocimiento-medico-tropa-y-marineria/",
    "clics": 0,
@@ -7743,6 +8307,14 @@
    "impresiones": 2,
    "ctr": 0,
    "posicion": 38.5
+  },
+  {
+   "query": "militar ume",
+   "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 63
   },
   {
    "query": "militar voluntario",
@@ -7783,6 +8355,14 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 44
+  },
+  {
+   "query": "militares ume",
+   "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 66
   },
   {
    "query": "ministerio de defensa cita previa",
@@ -7860,17 +8440,17 @@
    "query": "oposiciones al ejercito",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 9,
+   "impresiones": 11,
    "ctr": 0,
-   "posicion": 57.7
+   "posicion": 55.5
   },
   {
    "query": "oposiciones al ejército",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 29,
+   "impresiones": 31,
    "ctr": 0,
-   "posicion": 63.4
+   "posicion": 62.5
   },
   {
    "query": "oposiciones ejercito 2027",
@@ -7916,9 +8496,9 @@
    "query": "oposiciones para el ejercito",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 8,
+   "impresiones": 10,
    "ctr": 0,
-   "posicion": 59.5
+   "posicion": 55.4
   },
   {
    "query": "oposiciones tropa y marineria",
@@ -7964,9 +8544,9 @@
    "query": "packs cefot",
    "page": "https://orientacionmilitar.com/blog/que-llevar-al-cefot/",
    "clics": 0,
-   "impresiones": 24,
+   "impresiones": 27,
    "ctr": 0,
-   "posicion": 34.4
+   "posicion": 34.2
   },
   {
    "query": "para el ejercito",
@@ -8036,25 +8616,25 @@
    "query": "paracaidista españa",
    "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 30
+   "posicion": 36.5
   },
   {
    "query": "paracaidista militar",
    "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
    "clics": 0,
-   "impresiones": 5,
+   "impresiones": 6,
    "ctr": 0,
-   "posicion": 50
+   "posicion": 49.8
   },
   {
    "query": "paracaidistas",
    "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
    "clics": 0,
-   "impresiones": 10,
+   "impresiones": 13,
    "ctr": 0,
-   "posicion": 50.9
+   "posicion": 51.4
   },
   {
    "query": "paracaidistas del ejercito",
@@ -8105,6 +8685,14 @@
    "posicion": 40
   },
   {
+   "query": "paracaidistas españa",
+   "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 39
+  },
+  {
    "query": "paracaidistas españoles",
    "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
    "clics": 0,
@@ -8119,6 +8707,14 @@
    "impresiones": 4,
    "ctr": 0,
    "posicion": 51.2
+  },
+  {
+   "query": "pasar a la fuerza",
+   "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
+   "clics": 0,
+   "impresiones": 2,
+   "ctr": 0,
+   "posicion": 46
   },
   {
    "query": "pedir cita ejercito",
@@ -8204,9 +8800,9 @@
    "query": "plazas ejercito",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 6,
+   "impresiones": 8,
    "ctr": 0,
-   "posicion": 54.7
+   "posicion": 50.6
   },
   {
    "query": "plazas en el ejercito",
@@ -8220,9 +8816,9 @@
    "query": "plazas guardia civil",
    "page": "https://orientacionmilitar.com/blog/plazas-reservadas-militares-guardia-civil-policia/",
    "clics": 0,
-   "impresiones": 6,
+   "impresiones": 7,
    "ctr": 0,
-   "posicion": 55.5
+   "posicion": 57.1
   },
   {
    "query": "plazas militares",
@@ -8236,9 +8832,9 @@
    "query": "plazas para el ejercito",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 6,
+   "impresiones": 8,
    "ctr": 0,
-   "posicion": 60.7
+   "posicion": 53.8
   },
   {
    "query": "plazas reservadas militares policia nacional",
@@ -8265,12 +8861,20 @@
    "posicion": 40
   },
   {
+   "query": "plazas tropa y marineria 2027",
+   "page": "https://orientacionmilitar.com/blog/calendario-tropa-y-marineria/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 20
+  },
+  {
    "query": "plazas tropa y marinería",
    "page": "https://orientacionmilitar.com/blog/calendario-tropa-y-marineria/",
    "clics": 0,
-   "impresiones": 7,
+   "impresiones": 10,
    "ctr": 0,
-   "posicion": 71.1
+   "posicion": 67.7
   },
   {
    "query": "plazas tropa y marinería",
@@ -8311,6 +8915,14 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 6
+  },
+  {
+   "query": "postulacion al ejercito",
+   "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 9
   },
   {
    "query": "preparación acceso a tropa",
@@ -8452,9 +9064,9 @@
    "query": "prueba de aptitud tropa y marinería",
    "page": "https://orientacionmilitar.com/blog/prueba-de-aptitudes-tropa-y-marineria/",
    "clics": 0,
-   "impresiones": 17,
+   "impresiones": 19,
    "ctr": 0,
-   "posicion": 50.4
+   "posicion": 50.3
   },
   {
    "query": "pruebas ejercito",
@@ -8492,9 +9104,9 @@
    "query": "puedes entrar al ejercito con tatuajes",
    "page": "https://orientacionmilitar.com/blog/tatuajes-ejercito/",
    "clics": 0,
-   "impresiones": 5,
+   "impresiones": 6,
    "ctr": 0,
-   "posicion": 4.4
+   "posicion": 3.8
   },
   {
    "query": "puedes entrar al servicio militar con tatuajes",
@@ -8532,9 +9144,9 @@
    "query": "puedo entrar al ejercito con tatuajes",
    "page": "https://orientacionmilitar.com/blog/tatuajes-ejercito/",
    "clics": 0,
-   "impresiones": 5,
+   "impresiones": 7,
    "ctr": 0,
-   "posicion": 4.4
+   "posicion": 4
   },
   {
    "query": "puedo entrar al ejército con tatuajes",
@@ -8620,7 +9232,7 @@
    "query": "que es la legion",
    "page": "https://orientacionmilitar.com/blog/la-legion-ejercito-como-entrar/",
    "clics": 0,
-   "impresiones": 64,
+   "impresiones": 65,
    "ctr": 0,
    "posicion": 8.0
   },
@@ -8668,7 +9280,7 @@
    "query": "que hace la legion",
    "page": "https://orientacionmilitar.com/blog/la-legion-ejercito-como-entrar/",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
    "posicion": 11
   },
@@ -8785,6 +9397,14 @@
    "posicion": 56
   },
   {
+   "query": "qué documentación llevar",
+   "page": "https://orientacionmilitar.com/blog/cita-previa-tropa-y-marineria/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 8
+  },
+  {
    "query": "qué es la legión",
    "page": "https://orientacionmilitar.com/blog/la-legion-ejercito-como-entrar/",
    "clics": 0,
@@ -8839,6 +9459,14 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 47
+  },
+  {
+   "query": "reclutamiento 2027",
+   "page": "https://orientacionmilitar.com/blog/calendario-tropa-y-marineria/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 11
   },
   {
    "query": "reclutamiento defensa cita previa",
@@ -8932,9 +9560,9 @@
    "query": "reconocimiento médico tropa y marinería",
    "page": "https://orientacionmilitar.com/blog/reconocimiento-medico-tropa-y-marineria/",
    "clics": 0,
-   "impresiones": 23,
+   "impresiones": 26,
    "ctr": 0,
-   "posicion": 35
+   "posicion": 35.2
   },
   {
    "query": "requisitos ejercito",
@@ -9004,17 +9632,17 @@
    "query": "requisitos para el ejercito",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 6,
+   "impresiones": 8,
    "ctr": 0,
-   "posicion": 76
+   "posicion": 66.8
   },
   {
    "query": "requisitos para el ejercito",
    "page": "https://orientacionmilitar.com/blog/requisitos-tropa-y-marineria/",
    "clics": 0,
-   "impresiones": 5,
+   "impresiones": 6,
    "ctr": 0,
-   "posicion": 56
+   "posicion": 55
   },
   {
    "query": "requisitos para el ejercito español",
@@ -9076,17 +9704,17 @@
    "query": "requisitos para entrar al ejercito",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 10,
+   "impresiones": 14,
    "ctr": 0,
-   "posicion": 66.2
+   "posicion": 67.8
   },
   {
    "query": "requisitos para entrar al ejercito",
    "page": "https://orientacionmilitar.com/blog/requisitos-tropa-y-marineria/",
    "clics": 0,
-   "impresiones": 7,
+   "impresiones": 8,
    "ctr": 0,
-   "posicion": 67.6
+   "posicion": 66.5
   },
   {
    "query": "requisitos para entrar al ejercito de españa",
@@ -9108,9 +9736,9 @@
    "query": "requisitos para entrar al ejercito español",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 41
+   "posicion": 36.7
   },
   {
    "query": "requisitos para entrar al ejército",
@@ -9148,17 +9776,17 @@
    "query": "requisitos para entrar en el ejercito",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 38,
+   "impresiones": 43,
    "ctr": 0,
-   "posicion": 78.8
+   "posicion": 77.7
   },
   {
    "query": "requisitos para entrar en el ejercito",
    "page": "https://orientacionmilitar.com/blog/requisitos-tropa-y-marineria/",
    "clics": 0,
-   "impresiones": 39,
+   "impresiones": 44,
    "ctr": 0,
-   "posicion": 62.9
+   "posicion": 61.8
   },
   {
    "query": "requisitos para entrar en el ejercito español",
@@ -9252,9 +9880,9 @@
    "query": "requisitos para ingresar al ejercito",
    "page": "https://orientacionmilitar.com/blog/requisitos-tropa-y-marineria/",
    "clics": 0,
-   "impresiones": 9,
+   "impresiones": 10,
    "ctr": 0,
-   "posicion": 69.6
+   "posicion": 67.5
   },
   {
    "query": "requisitos para ingresar al ejercito español",
@@ -9263,6 +9891,14 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 57
+  },
+  {
+   "query": "requisitos para ir al ejercito",
+   "page": "https://orientacionmilitar.com/blog/requisitos-tropa-y-marineria/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 43
   },
   {
    "query": "requisitos para militar",
@@ -9276,9 +9912,9 @@
    "query": "requisitos para militar",
    "page": "https://orientacionmilitar.com/blog/requisitos-tropa-y-marineria/",
    "clics": 0,
-   "impresiones": 4,
+   "impresiones": 5,
    "ctr": 0,
-   "posicion": 51.8
+   "posicion": 49.8
   },
   {
    "query": "requisitos para reservistas del ejercito",
@@ -9316,9 +9952,9 @@
    "query": "requisitos para ser militar en españa",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 81.5
+   "posicion": 73.7
   },
   {
    "query": "requisitos para ser militar en españa",
@@ -9327,6 +9963,14 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 57
+  },
+  {
+   "query": "requisitos para ser militar español",
+   "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 64
   },
   {
    "query": "requisitos para ser militar mujer en españa",
@@ -9428,41 +10072,41 @@
    "query": "requisitos tropa y marineria",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 99
+   "posicion": 86
   },
   {
    "query": "requisitos tropa y marineria",
    "page": "https://orientacionmilitar.com/blog/requisitos-tropa-y-marineria/",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 61
+   "posicion": 53.5
   },
   {
    "query": "requisitos tropa y marinería",
    "page": "https://orientacionmilitar.com/blog/",
    "clics": 0,
-   "impresiones": 7,
+   "impresiones": 10,
    "ctr": 0,
-   "posicion": 32.4
+   "posicion": 33
   },
   {
    "query": "requisitos tropa y marinería",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
-   "impresiones": 17,
+   "impresiones": 24,
    "ctr": 0,
-   "posicion": 89.9
+   "posicion": 90.1
   },
   {
    "query": "requisitos tropa y marinería",
    "page": "https://orientacionmilitar.com/blog/requisitos-tropa-y-marineria/",
    "clics": 0,
-   "impresiones": 61,
+   "impresiones": 68,
    "ctr": 0,
-   "posicion": 72.8
+   "posicion": 71.2
   },
   {
    "query": "requisitos ume",
@@ -9524,9 +10168,33 @@
    "query": "reservista",
    "page": "https://orientacionmilitar.com/blog/reservista-voluntario-fuerzas-armadas/",
    "clics": 0,
-   "impresiones": 8,
+   "impresiones": 9,
    "ctr": 0,
-   "posicion": 49.6
+   "posicion": 48.8
+  },
+  {
+   "query": "reservista del ejercito",
+   "page": "https://orientacionmilitar.com/blog/reservista-voluntario-fuerzas-armadas/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 45
+  },
+  {
+   "query": "reservista ejercito",
+   "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 58
+  },
+  {
+   "query": "reservista ejercito",
+   "page": "https://orientacionmilitar.com/blog/reservista-voluntario-fuerzas-armadas/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 32
   },
   {
    "query": "reservista españa",
@@ -9572,9 +10240,9 @@
    "query": "reservista voluntario",
    "page": "https://orientacionmilitar.com/blog/reservista-voluntario-fuerzas-armadas/",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 64
+   "posicion": 50
   },
   {
    "query": "reservista voluntario 2026 españa",
@@ -9642,11 +10310,27 @@
   },
   {
    "query": "reservistas del ejercito",
+   "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 67
+  },
+  {
+   "query": "reservistas del ejercito",
+   "page": "https://orientacionmilitar.com/blog/reservista-voluntario-fuerzas-armadas/",
+   "clics": 0,
+   "impresiones": 2,
+   "ctr": 0,
+   "posicion": 35.5
+  },
+  {
+   "query": "reservistas ejercito",
    "page": "https://orientacionmilitar.com/blog/reservista-voluntario-fuerzas-armadas/",
    "clics": 0,
    "impresiones": 1,
    "ctr": 0,
-   "posicion": 42
+   "posicion": 37
   },
   {
    "query": "reservistas ejercito español",
@@ -9684,9 +10368,9 @@
    "query": "reservistas voluntarios",
    "page": "https://orientacionmilitar.com/blog/reservista-voluntario-fuerzas-armadas/",
    "clics": 0,
-   "impresiones": 4,
+   "impresiones": 5,
    "ctr": 0,
-   "posicion": 15.5
+   "posicion": 27.6
   },
   {
    "query": "reservistas voluntarios 2025",
@@ -9737,12 +10421,20 @@
    "posicion": 3
   },
   {
+   "query": "se puede entrar a la marina con tatuajes 2026",
+   "page": "https://orientacionmilitar.com/blog/tatuajes-ejercito/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 5
+  },
+  {
    "query": "se puede entrar al ejercito con tatuajes",
    "page": "https://orientacionmilitar.com/blog/tatuajes-ejercito/",
    "clics": 0,
-   "impresiones": 6,
+   "impresiones": 7,
    "ctr": 0,
-   "posicion": 7.5
+   "posicion": 6.6
   },
   {
    "query": "se puede entrar al ejército con tatuajes",
@@ -9796,9 +10488,9 @@
    "query": "se puede ser militar con tatuajes",
    "page": "https://orientacionmilitar.com/blog/tatuajes-ejercito/",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 8
+   "posicion": 4.5
   },
   {
    "query": "se puede ser militar en españa siendo extranjero",
@@ -9812,9 +10504,9 @@
    "query": "se puede tener tatuajes para ser militar",
    "page": "https://orientacionmilitar.com/blog/tatuajes-ejercito/",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 9
+   "posicion": 28.5
   },
   {
    "query": "sedena convocatoria 2027",
@@ -9884,9 +10576,17 @@
    "query": "servicio militar voluntario",
    "page": "https://orientacionmilitar.com/blog/reservista-voluntario-fuerzas-armadas/",
    "clics": 0,
-   "impresiones": 3,
+   "impresiones": 5,
    "ctr": 0,
-   "posicion": 45.7
+   "posicion": 39.2
+  },
+  {
+   "query": "servicio militar voluntario españa",
+   "page": "https://orientacionmilitar.com/blog/reservista-voluntario-fuerzas-armadas/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 41
   },
   {
    "query": "servicio militar voluntario españa 2026",
@@ -9895,6 +10595,14 @@
    "impresiones": 3,
    "ctr": 0,
    "posicion": 23
+  },
+  {
+   "query": "servicio voluntario militar",
+   "page": "https://orientacionmilitar.com/blog/reservista-voluntario-fuerzas-armadas/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 47
   },
   {
    "query": "si",
@@ -10052,9 +10760,9 @@
    "query": "soldados paracaidistas",
    "page": "https://orientacionmilitar.com/blog/bripac-brigada-paracaidista/",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 47
+   "posicion": 53.7
   },
   {
    "query": "soldados plazas",
@@ -10068,9 +10776,9 @@
    "query": "soldados y marineros",
    "page": "https://orientacionmilitar.com/blog/",
    "clics": 0,
-   "impresiones": 4,
+   "impresiones": 5,
    "ctr": 0,
-   "posicion": 18.5
+   "posicion": 18.6
   },
   {
    "query": "solicitar cita previa ejercito",
@@ -10087,6 +10795,22 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 27
+  },
+  {
+   "query": "solicitud cita previa tropa y marineria",
+   "page": "https://orientacionmilitar.com/blog/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 45
+  },
+  {
+   "query": "solicitud cita previa tropa y marineria",
+   "page": "https://orientacionmilitar.com/blog/cita-previa-tropa-y-marineria/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 28
   },
   {
    "query": "solicitud ejercito",
@@ -10148,9 +10872,9 @@
    "query": "tatuajes",
    "page": "https://orientacionmilitar.com/blog/tatuajes-ejercito/",
    "clics": 0,
-   "impresiones": 1,
+   "impresiones": 2,
    "ctr": 0,
-   "posicion": 3
+   "posicion": 5
   },
   {
    "query": "tatuajes ejercito",
@@ -10201,6 +10925,14 @@
    "posicion": 1
   },
   {
+   "query": "tengo 35 años",
+   "page": "https://orientacionmilitar.com/blog/promocion-interna-suboficial-tropa/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 4
+  },
+  {
    "query": "tengo un grado superior",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
@@ -10220,9 +10952,9 @@
    "query": "test de personalidad tropa y marinería",
    "page": "https://orientacionmilitar.com/blog/prueba-de-aptitudes-tropa-y-marineria/",
    "clics": 0,
-   "impresiones": 35,
+   "impresiones": 38,
    "ctr": 0,
-   "posicion": 64.5
+   "posicion": 64.1
   },
   {
    "query": "test promoción interna militar",
@@ -10231,6 +10963,22 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 34
+  },
+  {
+   "query": "tierra",
+   "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 8
+  },
+  {
+   "query": "todo",
+   "page": "https://orientacionmilitar.com/blog/que-llevar-al-cefot/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 4
   },
   {
    "query": "tropa",
@@ -10306,11 +11054,19 @@
   },
   {
    "query": "tropa y marineria cita previa",
-   "page": "https://orientacionmilitar.com/blog/cita-previa-tropa-y-marineria/",
+   "page": "https://orientacionmilitar.com/blog/",
    "clics": 0,
    "impresiones": 1,
    "ctr": 0,
-   "posicion": 30
+   "posicion": 43
+  },
+  {
+   "query": "tropa y marineria cita previa",
+   "page": "https://orientacionmilitar.com/blog/cita-previa-tropa-y-marineria/",
+   "clics": 0,
+   "impresiones": 2,
+   "ctr": 0,
+   "posicion": 28
   },
   {
    "query": "tropa y marinería",
@@ -10337,10 +11093,18 @@
    "posicion": 8
   },
   {
+   "query": "u m e",
+   "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 52
+  },
+  {
    "query": "ume",
    "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/",
    "clics": 0,
-   "impresiones": 22,
+   "impresiones": 23,
    "ctr": 0,
    "posicion": 57.9
   },
@@ -10351,6 +11115,14 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 9
+  },
+  {
+   "query": "ume alicante",
+   "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 1
   },
   {
    "query": "ume ejercito",
@@ -10396,9 +11168,25 @@
    "query": "ume madrid",
    "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/",
    "clics": 0,
-   "impresiones": 2,
+   "impresiones": 3,
    "ctr": 0,
-   "posicion": 71
+   "posicion": 65
+  },
+  {
+   "query": "ume militar",
+   "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 60
+  },
+  {
+   "query": "ume militares",
+   "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 61
   },
   {
    "query": "ume que es",
@@ -10492,9 +11280,9 @@
    "query": "unidad militar de emergencias",
    "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/",
    "clics": 0,
-   "impresiones": 6,
+   "impresiones": 7,
    "ctr": 0,
-   "posicion": 61.5
+   "posicion": 62
   },
   {
    "query": "unidad militar de emergencias (ume)",
@@ -10521,6 +11309,14 @@
    "posicion": 9
   },
   {
+   "query": "unidades militares",
+   "page": "https://orientacionmilitar.com/unidades/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 38
+  },
+  {
    "query": "urumedia org formarse",
    "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/",
    "clics": 0,
@@ -10540,7 +11336,7 @@
    "query": "vacantes ume 2026",
    "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/#donde-esta-la-ume-sus-batallones-y-bases",
    "clics": 0,
-   "impresiones": 3,
+   "impresiones": 4,
    "ctr": 0,
    "posicion": 8
   },
@@ -10548,7 +11344,7 @@
    "query": "vacantes ume 2026",
    "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/#que-es-la-ume-y-cuando-se-creo",
    "clics": 0,
-   "impresiones": 3,
+   "impresiones": 4,
    "ctr": 0,
    "posicion": 8
   },
@@ -10556,7 +11352,7 @@
    "query": "vacantes ume 2026",
    "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/#que-formacion-se-recibe-al-llegar-a-la-ume",
    "clics": 0,
-   "impresiones": 3,
+   "impresiones": 4,
    "ctr": 0,
    "posicion": 8
   },
@@ -10564,7 +11360,7 @@
    "query": "vacantes ume 2026",
    "page": "https://orientacionmilitar.com/blog/ume-unidad-militar-de-emergencias/#que-hace-la-ume",
    "clics": 0,
-   "impresiones": 3,
+   "impresiones": 4,
    "ctr": 0,
    "posicion": 8
   },
@@ -10583,6 +11379,14 @@
    "impresiones": 1,
    "ctr": 0,
    "posicion": 29
+  },
+  {
+   "query": "voluntario servicio militar",
+   "page": "https://orientacionmilitar.com/blog/reservista-voluntario-fuerzas-armadas/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 34
   },
   {
    "query": "voluntarios reservistas",
@@ -10609,6 +11413,14 @@
    "posicion": 7
   },
   {
+   "query": "y al ejercito",
+   "page": "https://orientacionmilitar.com/blog/extranjeros-ejercito-espanol/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 8
+  },
+  {
    "query": "y de aire",
    "page": "https://orientacionmilitar.com/blog/como-entrar-en-el-ejercito/",
    "clics": 0,
@@ -10633,12 +11445,36 @@
    "posicion": 1
   },
   {
+   "query": "y en el ejército",
+   "page": "https://orientacionmilitar.com/blog/tatuajes-ejercito/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 3
+  },
+  {
    "query": "y en la cara",
    "page": "https://orientacionmilitar.com/blog/tatuajes-ejercito/",
    "clics": 0,
    "impresiones": 1,
    "ctr": 0,
    "posicion": 5
+  },
+  {
+   "query": "y militar",
+   "page": "https://orientacionmilitar.com/blog/extranjeros-ejercito-espanol/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 9
+  },
+  {
+   "query": "y para el ejército",
+   "page": "https://orientacionmilitar.com/blog/tatuajes-ejercito/",
+   "clics": 0,
+   "impresiones": 1,
+   "ctr": 0,
+   "posicion": 3
   },
   {
    "query": "zapac",
@@ -10668,9 +11504,9 @@
    "query": "zapadores paracaidistas",
    "page": "https://orientacionmilitar.com/blog/ezapac-zapadores-paracaidistas/",
    "clics": 0,
-   "impresiones": 30,
+   "impresiones": 34,
    "ctr": 0,
-   "posicion": 18.3
+   "posicion": 17.2
   },
   {
    "query": "zapsac",
@@ -11163,6 +11999,27 @@
    "impresiones": 403,
    "ctr": 0.7,
    "posicion": 12.9
+  },
+  {
+   "date": "2026-12-13",
+   "clics": 3,
+   "impresiones": 423,
+   "ctr": 0.7,
+   "posicion": 11.6
+  },
+  {
+   "date": "2026-12-14",
+   "clics": 4,
+   "impresiones": 434,
+   "ctr": 0.9,
+   "posicion": 15.0
+  },
+  {
+   "date": "2026-12-15",
+   "clics": 0,
+   "impresiones": 343,
+   "ctr": 0,
+   "posicion": 11.1
   }
  ]
 }
